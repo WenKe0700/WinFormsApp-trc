@@ -22,6 +22,8 @@ namespace WinFormsApp_trc
         //结果
         public string Result { get; set; }
 
+        public string ResultColor { get; set; }
+
 
     }
 }
